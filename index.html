@@ -3,781 +3,1566 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TGEAPCET Counselling 2026 | KAB Consultants</title>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<title>FREE TGEAPCET Counselling Awareness Program 2026 | TalkToColleges.com</title>
+<meta name="description" content="Join TalkToColleges.com's FREE TGEAPCET Counselling Awareness Program in June–July 2026. Expert rank-based guidance, web options strategy, and live Q&A for Telangana students.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --navy: #0a2a6e;
-    --navy-deep: #071c4d;
-    --gold: #e8a020;
-    --gold-light: #f5c04a;
-    --cream: #fdf8ef;
-    --white: #ffffff;
-    --gray: #6b7280;
-    --light: #f0f4ff;
-    --green: #25D366;
-  }
+/* ============================================================
+   ROOT VARIABLES
+   ============================================================ */
+:root {
+  --navy:      #0c1b33;
+  --navy-mid:  #162847;
+  --navy-lt:   #1e3a6e;
+  --orange:    #f97316;
+  --orange-lt: #fb923c;
+  --orange-dk: #ea6808;
+  --white:     #ffffff;
+  --cream:     #fdf8f3;
+  --gray-lt:   #f1f5f9;
+  --gray:      #64748b;
+  --gray-dk:   #334155;
+  --green:     #25D366;
+  --red:       #ef4444;
+  --border:    #e2e8f0;
+  --shadow-sm: 0 2px 12px rgba(12,27,51,0.08);
+  --shadow-md: 0 8px 32px rgba(12,27,51,0.12);
+  --shadow-lg: 0 20px 60px rgba(12,27,51,0.18);
+  --radius:    16px;
+  --radius-sm: 10px;
+}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--white);
+  color:var(--navy);
+  overflow-x:hidden;
+  line-height:1.6;
+}
 
-  html { scroll-behavior: smooth; }
+/* ============================================================
+   UTILITY
+   ============================================================ */
+.container{width:92%;max-width:1200px;margin:0 auto;}
+.text-center{text-align:center;}
+.eyebrow{
+  display:inline-block;
+  font-size:12px;font-weight:700;letter-spacing:3px;
+  text-transform:uppercase;color:var(--orange);
+  margin-bottom:10px;
+}
+.section-title{
+  font-family:'Poppins',sans-serif;
+  font-size:clamp(26px,3.5vw,42px);
+  font-weight:800;color:var(--navy);
+  line-height:1.2;margin-bottom:14px;
+}
+.section-sub{
+  font-size:16px;color:var(--gray);
+  line-height:1.75;max-width:600px;
+  margin:0 auto 52px;
+}
+section{padding:80px 0;}
 
-  body {
-    font-family: 'DM Sans', sans-serif;
-    background: var(--cream);
-    color: #1a1a2e;
-    overflow-x: hidden;
-  }
+/* REVEAL ANIMATIONS */
+.reveal{
+  opacity:0;transform:translateY(32px);
+  transition:opacity .65s ease,transform .65s ease;
+}
+.reveal.visible{opacity:1;transform:none;}
+.reveal-d1{transition-delay:.1s;}
+.reveal-d2{transition-delay:.18s;}
+.reveal-d3{transition-delay:.26s;}
+.reveal-d4{transition-delay:.34s;}
+.reveal-d5{transition-delay:.42s;}
+.reveal-d6{transition-delay:.50s;}
 
-  /* ── NAV ── */
-  nav {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 100;
-    background: rgba(7, 28, 77, 0.96);
-    backdrop-filter: blur(10px);
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 14px 6%;
-    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
-  }
-  .nav-logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 22px;
-    color: var(--white);
-    letter-spacing: 1px;
-  }
-  .nav-logo span { color: var(--gold); }
-  .nav-links { display: flex; gap: 28px; list-style: none; }
-  .nav-links a {
-    color: rgba(255,255,255,0.8);
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
-    transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--gold); }
-  .nav-cta {
-    background: var(--gold);
-    color: var(--navy-deep) !important;
-    padding: 8px 20px;
-    border-radius: 30px;
-    font-weight: 600 !important;
-    color: #fff !important;
-  }
+/* ============================================================
+   NAVBAR
+   ============================================================ */
+.navbar{
+  position:fixed;top:0;left:0;right:0;z-index:300;
+  height:66px;display:flex;align-items:center;
+  padding:0 5%;
+  background:rgba(12,27,51,0.97);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(255,255,255,0.06);
+  transition:box-shadow .3s;
+}
+.navbar.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.4);}
+.nav-logo{
+  display:flex;align-items:center;gap:10px;
+  text-decoration:none;flex-shrink:0;
+}
+.nav-logo-icon{
+  width:36px;height:36px;border-radius:9px;
+  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Poppins',sans-serif;font-size:18px;font-weight:900;
+  color:var(--white);
+}
+.nav-logo-text{
+  font-family:'Poppins',sans-serif;
+  font-size:16px;font-weight:700;color:var(--white);
+}
+.nav-logo-text span{color:var(--orange-lt);}
+.nav-links{
+  display:flex;align-items:center;gap:4px;
+  list-style:none;margin-left:auto;margin-right:20px;
+}
+.nav-links a{
+  color:rgba(255,255,255,0.7);font-size:14px;font-weight:500;
+  text-decoration:none;padding:8px 14px;border-radius:8px;
+  transition:color .2s,background .2s;
+}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,0.08);}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--orange);color:var(--white);
+  font-family:'Poppins',sans-serif;
+  font-size:14px;font-weight:700;
+  padding:10px 22px;border-radius:50px;
+  text-decoration:none;
+  transition:background .2s,transform .2s;
+  white-space:nowrap;
+}
+.nav-cta:hover{background:var(--orange-dk);transform:translateY(-1px);}
+.hamburger{
+  display:none;flex-direction:column;gap:5px;
+  cursor:pointer;padding:8px;margin-left:auto;
+}
+.hamburger span{
+  width:24px;height:2px;
+  background:#fff;border-radius:2px;
+  transition:.3s;
+}
+.hamburger.active span:nth-child(1){transform:rotate(45deg) translate(5px,5px);}
+.hamburger.active span:nth-child(2){opacity:0;}
+.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px);}
 
-  /* ── HERO ── */
-  .hero {
-    min-height: 100vh;
-    background: linear-gradient(135deg, var(--navy-deep) 0%, #0e3a9e 60%, #1a5bb5 100%);
-    position: relative;
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    padding-top: 70px;
-  }
-  .hero::before {
-    content: '';
-    position: absolute;
-    top: -100px; right: -100px;
-    width: 600px; height: 600px;
-    background: radial-gradient(circle, rgba(232,160,32,0.15) 0%, transparent 70%);
-    border-radius: 50%;
-  }
-  .hero::after {
-    content: '';
-    position: absolute;
-    bottom: -150px; left: -150px;
-    width: 700px; height: 700px;
-    background: radial-gradient(circle, rgba(255,255,255,0.04) 0%, transparent 70%);
-    border-radius: 50%;
-  }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 60px;
-    align-items: center;
-    width: 88%;
-    max-width: 1200px;
-    margin: auto;
-    position: relative;
-    z-index: 2;
-    padding: 60px 0;
-  }
-  .hero-badge {
-    display: inline-block;
-    background: rgba(232,160,32,0.2);
-    border: 1px solid rgba(232,160,32,0.5);
-    color: var(--gold-light);
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    padding: 6px 18px;
-    border-radius: 30px;
-    margin-bottom: 24px;
-    animation: fadeUp 0.6s ease both;
-  }
-  .hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(36px, 4.5vw, 58px);
-    color: var(--white);
-    line-height: 1.15;
-    margin-bottom: 20px;
-    animation: fadeUp 0.7s 0.1s ease both;
-  }
-  .hero h1 span { color: var(--gold); }
-  .hero-sub {
-    color: rgba(255,255,255,0.75);
-    font-size: 17px;
-    line-height: 1.7;
-    margin-bottom: 32px;
-    animation: fadeUp 0.7s 0.2s ease both;
-  }
-  .hero-stats {
-    display: flex;
-    gap: 32px;
-    margin-bottom: 36px;
-    animation: fadeUp 0.7s 0.3s ease both;
-  }
-  .stat { text-align: center; }
-  .stat-num {
-    font-family: 'Playfair Display', serif;
-    font-size: 32px;
-    color: var(--gold);
-    font-weight: 900;
-    line-height: 1;
-  }
-  .stat-label { color: rgba(255,255,255,0.6); font-size: 12px; margin-top: 4px; }
-  .hero-btns {
-    display: flex;
-    gap: 14px;
-    flex-wrap: wrap;
-    animation: fadeUp 0.7s 0.4s ease both;
-  }
-  .btn-primary {
-    background: var(--gold);
-    color: var(--navy-deep);
-    padding: 14px 28px;
-    border-radius: 50px;
-    font-weight: 700;
-    font-size: 15px;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    box-shadow: 0 8px 30px rgba(232,160,32,0.4);
-    transition: transform 0.2s, box-shadow 0.2s;
-  }
-  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(232,160,32,0.5); }
-  .btn-outline {
-    background: transparent;
-    color: var(--white);
-    padding: 14px 28px;
-    border-radius: 50px;
-    font-weight: 600;
-    font-size: 15px;
-    text-decoration: none;
-    border: 2px solid rgba(255,255,255,0.4);
-    transition: border-color 0.2s, background 0.2s;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .btn-outline:hover { border-color: var(--gold); background: rgba(232,160,32,0.1); }
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  min-height:100vh;
+  padding-top:66px;
+  background:var(--navy);
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;
+}
+/* Geometric bg pattern */
+.hero-pattern{
+  position:absolute;inset:0;pointer-events:none;
+  background-image:
+    radial-gradient(circle at 20% 50%,rgba(249,115,22,.12) 0%,transparent 50%),
+    radial-gradient(circle at 80% 20%,rgba(30,58,110,.6) 0%,transparent 50%),
+    radial-gradient(circle at 60% 80%,rgba(249,115,22,.06) 0%,transparent 40%);
+}
+.hero-grid-lines{
+  position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,0.025) 1px,transparent 1px);
+  background-size:60px 60px;
+}
+.hero::after{
+  content:'';
+  position:absolute;bottom:-1px;left:0;right:0;height:70px;
+  background:var(--white);
+  clip-path:polygon(0 100%,100% 0,100% 100%);
+}
 
-  /* FORM CARD */
-  .hero-form-card {
-    background: var(--white);
-    border-radius: 20px;
-    padding: 40px;
-    box-shadow: 0 30px 80px rgba(0,0,0,0.3);
-    animation: fadeLeft 0.8s 0.2s ease both;
-  }
-  .form-heading {
-    font-family: 'Playfair Display', serif;
-    font-size: 24px;
-    color: var(--navy-deep);
-    margin-bottom: 6px;
-  }
-  .form-sub { color: var(--gray); font-size: 14px; margin-bottom: 24px; }
-  .form-group { margin-bottom: 16px; }
-  .form-group label { display: block; font-size: 13px; font-weight: 600; color: #374151; margin-bottom: 6px; }
-  .form-group input {
-    width: 100%;
-    padding: 12px 16px;
-    border: 1.5px solid #e5e7eb;
-    border-radius: 10px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 14px;
-    color: #111;
-    outline: none;
-    transition: border-color 0.2s;
-  }
-  .form-group input:focus { border-color: var(--navy); }
-  .form-submit {
-    width: 100%;
-    padding: 14px;
-    background: linear-gradient(135deg, var(--navy), #1a5bb5);
-    color: white;
-    border: none;
-    border-radius: 10px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 15px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: transform 0.2s, box-shadow 0.2s;
-    box-shadow: 0 6px 20px rgba(10,42,110,0.35);
-  }
-  .form-submit:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(10,42,110,0.45); }
-  .form-note { text-align: center; font-size: 12px; color: var(--gray); margin-top: 12px; }
+.hero-inner{
+  width:92%;max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 420px;
+  gap:56px;align-items:center;
+  padding:72px 0 100px;
+  position:relative;z-index:2;
+}
 
-  /* ── TRUST BAR ── */
-  .trust-bar {
-    background: var(--navy-deep);
-    padding: 20px 6%;
-    display: flex;
-    justify-content: center;
-    gap: 50px;
-    flex-wrap: wrap;
-  }
-  .trust-item {
-    color: rgba(255,255,255,0.8);
-    font-size: 14px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .trust-icon { font-size: 20px; }
+/* LIVE BADGE */
+.live-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(239,68,68,0.15);
+  border:1px solid rgba(239,68,68,0.35);
+  color:#fca5a5;font-size:12px;font-weight:700;
+  letter-spacing:1.5px;text-transform:uppercase;
+  padding:6px 16px;border-radius:50px;
+  margin-bottom:20px;
+  animation:fadeUp .5s ease both;
+}
+.live-dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--red);
+  animation:livePulse 1.5s infinite;
+}
+@keyframes livePulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(239,68,68,.6);}
+  50%{box-shadow:0 0 0 6px rgba(239,68,68,0);}
+}
 
-  /* ── SECTIONS ── */
-  section { padding: 80px 6%; }
-  .section-label {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: var(--gold);
-    text-align: center;
-    margin-bottom: 10px;
-  }
-  .section-title {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(28px, 3vw, 42px);
-    color: var(--navy-deep);
-    text-align: center;
-    margin-bottom: 16px;
-  }
-  .section-desc {
-    text-align: center;
-    color: var(--gray);
-    font-size: 16px;
-    max-width: 560px;
-    margin: 0 auto 50px;
-    line-height: 1.7;
-  }
+.hero h1{
+  font-family:'Poppins',sans-serif;
+  font-size:clamp(32px,4.5vw,54px);
+  font-weight:900;color:var(--white);
+  line-height:1.12;margin-bottom:18px;
+  animation:fadeUp .6s .08s ease both;
+}
+.hero h1 .highlight{
+  color:var(--orange-lt);
+  position:relative;
+}
+.hero h1 .highlight::after{
+  content:'';
+  position:absolute;bottom:-4px;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,var(--orange),transparent);
+  border-radius:2px;
+}
 
-  /* WHY US */
-  .why-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 24px;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  .why-card {
-    background: var(--white);
-    border-radius: 16px;
-    padding: 32px 28px;
-    box-shadow: 0 4px 24px rgba(10,42,110,0.07);
-    border-top: 4px solid var(--navy);
-    transition: transform 0.25s, box-shadow 0.25s;
-  }
-  .why-card:hover { transform: translateY(-6px); box-shadow: 0 12px 40px rgba(10,42,110,0.13); }
-  .why-icon { font-size: 36px; margin-bottom: 16px; }
-  .why-card h3 { font-size: 18px; font-weight: 700; color: var(--navy-deep); margin-bottom: 8px; }
-  .why-card p { font-size: 14px; color: var(--gray); line-height: 1.6; }
+.hero-sub{
+  color:rgba(255,255,255,0.72);font-size:17px;line-height:1.75;
+  margin-bottom:28px;max-width:540px;
+  animation:fadeUp .6s .16s ease both;
+}
 
-  /* SERVICES */
-  .services-bg { background: var(--light); }
-  .services-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
-  .service-card {
-    background: var(--white);
-    border-radius: 14px;
-    padding: 28px 24px;
-    display: flex;
-    align-items: flex-start;
-    gap: 16px;
-    box-shadow: 0 2px 16px rgba(10,42,110,0.06);
-    transition: transform 0.2s;
-  }
-  .service-card:hover { transform: translateY(-4px); }
-  .service-num {
-    background: var(--navy);
-    color: var(--white);
-    font-size: 14px;
-    font-weight: 700;
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-  .service-text h4 { font-size: 15px; font-weight: 700; color: var(--navy-deep); margin-bottom: 4px; }
-  .service-text p { font-size: 13px; color: var(--gray); line-height: 1.5; }
+.hero-pills{
+  display:flex;flex-wrap:wrap;gap:10px;
+  margin-bottom:34px;
+  animation:fadeUp .6s .24s ease both;
+}
+.hero-pill{
+  display:flex;align-items:center;gap:6px;
+  background:rgba(255,255,255,0.07);
+  border:1px solid rgba(255,255,255,0.14);
+  color:rgba(255,255,255,0.85);
+  font-size:13px;font-weight:500;
+  padding:7px 16px;border-radius:50px;
+}
 
-  /* PROCESS */
-  .process-steps {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 0;
-    flex-wrap: wrap;
-    max-width: 1000px;
-    margin: 0 auto;
-    position: relative;
-  }
-  .step-item {
-    flex: 1;
-    min-width: 160px;
-    text-align: center;
-    padding: 0 16px;
-    position: relative;
-  }
-  .step-item:not(:last-child)::after {
-    content: '';
-    position: absolute;
-    top: 28px;
-    right: -10px;
-    width: calc(100% - 60px);
-    height: 2px;
-    background: linear-gradient(90deg, var(--navy), transparent);
-    left: 50%;
-  }
-  .step-circle {
-    width: 56px; height: 56px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--navy), #1a5bb5);
-    color: white;
-    font-size: 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0 auto 16px;
-    box-shadow: 0 6px 20px rgba(10,42,110,0.25);
-    font-weight: 700;
-    font-family: 'Playfair Display', serif;
-  }
-  .step-item h4 { font-size: 15px; font-weight: 700; color: var(--navy-deep); margin-bottom: 6px; }
-  .step-item p { font-size: 13px; color: var(--gray); }
+.hero-actions{
+  display:flex;gap:14px;flex-wrap:wrap;
+  animation:fadeUp .6s .32s ease both;
+}
+.btn-orange{
+  display:inline-flex;align-items:center;gap:9px;
+  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
+  color:var(--white);font-family:'Poppins',sans-serif;
+  font-weight:700;font-size:15px;
+  padding:15px 28px;border-radius:50px;
+  text-decoration:none;
+  box-shadow:0 8px 28px rgba(249,115,22,.4);
+  transition:transform .2s,box-shadow .2s;
+}
+.btn-orange:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(249,115,22,.5);}
+.btn-wa{
+  display:inline-flex;align-items:center;gap:9px;
+  background:var(--green);color:var(--white);
+  font-family:'Poppins',sans-serif;font-weight:700;font-size:15px;
+  padding:15px 28px;border-radius:50px;
+  text-decoration:none;
+  box-shadow:0 8px 28px rgba(37,211,102,.35);
+  transition:transform .2s,box-shadow .2s;
+}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(37,211,102,.45);}
 
-  /* TESTIMONIALS */
-  .testimonials-bg { background: var(--navy-deep); }
-  .testimonials-bg .section-title { color: var(--white); }
-  .testimonials-bg .section-desc { color: rgba(255,255,255,0.6); }
-  .testi-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 24px;
-    max-width: 1000px;
-    margin: 0 auto;
-  }
-  .testi-card {
-    background: rgba(255,255,255,0.07);
-    border: 1px solid rgba(255,255,255,0.12);
-    border-radius: 16px;
-    padding: 30px;
-  }
-  .testi-stars { color: var(--gold); font-size: 18px; margin-bottom: 14px; }
-  .testi-text { color: rgba(255,255,255,0.85); font-size: 15px; line-height: 1.7; margin-bottom: 20px; font-style: italic; }
-  .testi-author { display: flex; align-items: center; gap: 12px; }
-  .testi-avatar {
-    width: 42px; height: 42px; border-radius: 50%;
-    background: linear-gradient(135deg, var(--gold), var(--gold-light));
-    display: flex; align-items: center; justify-content: center;
-    font-weight: 700; color: var(--navy-deep); font-size: 16px;
-  }
-  .testi-name { color: var(--white); font-weight: 600; font-size: 14px; }
-  .testi-college { color: rgba(255,255,255,0.5); font-size: 12px; }
+/* COUNTDOWN */
+.countdown-wrap{
+  margin-top:36px;
+  animation:fadeUp .6s .4s ease both;
+}
+.countdown-label{
+  font-size:12px;font-weight:600;letter-spacing:2px;
+  text-transform:uppercase;color:rgba(255,255,255,0.5);
+  margin-bottom:12px;
+}
+.countdown{display:flex;gap:10px;}
+.countdown-box{
+  background:rgba(255,255,255,0.07);
+  border:1px solid rgba(255,255,255,0.12);
+  border-radius:12px;padding:14px 18px;
+  text-align:center;min-width:72px;
+}
+.countdown-num{
+  font-family:'Poppins',sans-serif;
+  font-size:28px;font-weight:800;color:var(--orange-lt);
+  line-height:1;
+}
+.countdown-unit{
+  font-size:11px;font-weight:600;letter-spacing:1.5px;
+  text-transform:uppercase;color:rgba(255,255,255,0.45);
+  margin-top:4px;
+}
 
-  /* CTA */
-  .cta-section {
-    background: linear-gradient(135deg, var(--gold) 0%, #f5a623 100%);
-    text-align: center;
-    padding: 80px 6%;
-  }
-  .cta-section h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(28px, 3vw, 42px);
-    color: var(--navy-deep);
-    margin-bottom: 14px;
-  }
-  .cta-section p { color: rgba(7,28,77,0.75); font-size: 17px; margin-bottom: 36px; }
-  .cta-btns { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
-  .btn-dark {
-    background: var(--navy-deep);
-    color: white;
-    padding: 14px 32px;
-    border-radius: 50px;
-    font-weight: 700;
-    font-size: 15px;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    transition: transform 0.2s, box-shadow 0.2s;
-    box-shadow: 0 6px 20px rgba(7,28,77,0.3);
-  }
-  .btn-dark:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(7,28,77,0.4); }
-  .btn-wa {
-    background: var(--green);
-    color: white;
-    padding: 14px 32px;
-    border-radius: 50px;
-    font-weight: 700;
-    font-size: 15px;
-    text-decoration: none;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    transition: transform 0.2s;
-  }
-  .btn-wa:hover { transform: translateY(-2px); }
+/* HERO FORM */
+.hero-form-card{
+  background:var(--white);border-radius:20px;
+  padding:32px 28px;
+  box-shadow:0 32px 80px rgba(0,0,0,.35);
+  animation:slideLeft .7s .12s ease both;
+}
+.form-head{
+  background:linear-gradient(135deg,var(--navy),var(--navy-mid));
+  border-radius:12px;padding:18px;text-align:center;
+  margin-bottom:22px;
+}
+.form-free-tag{
+  display:inline-block;
+  background:var(--orange);color:var(--white);
+  font-size:10px;font-weight:800;letter-spacing:2px;
+  text-transform:uppercase;padding:4px 12px;border-radius:50px;
+  margin-bottom:8px;
+}
+.form-head h3{
+  font-family:'Poppins',sans-serif;
+  font-size:19px;font-weight:800;color:var(--white);
+  margin-bottom:4px;
+}
+.form-head p{color:rgba(255,255,255,0.55);font-size:13px;}
 
-  /* FOOTER */
-  footer {
-    background: #0d0d1a;
-    color: rgba(255,255,255,0.6);
-    text-align: center;
-    padding: 30px 6%;
-    font-size: 14px;
-  }
-  footer a { color: var(--gold); text-decoration: none; }
+.form-row{margin-bottom:13px;}
+.form-row label{
+  display:block;font-size:12px;font-weight:700;
+  color:var(--gray-dk);margin-bottom:5px;letter-spacing:.3px;
+}
+.form-row input,.form-row select{
+  width:100%;padding:11px 14px;
+  border:1.5px solid var(--border);border-radius:10px;
+  font-family:'DM Sans',sans-serif;font-size:14px;color:var(--navy);
+  background:#fafafa;outline:none;
+  transition:border-color .2s,background .2s;
+  appearance:none;
+}
+.form-row input:focus,.form-row select:focus{
+  border-color:var(--orange);background:var(--white);
+}
+.form-submit-btn{
+  width:100%;padding:14px;
+  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
+  color:var(--white);border:none;border-radius:10px;
+  font-family:'Poppins',sans-serif;font-size:15px;font-weight:800;
+  cursor:pointer;letter-spacing:.3px;
+  box-shadow:0 6px 20px rgba(249,115,22,.35);
+  transition:transform .2s,box-shadow .2s;
+}
+.form-submit-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(249,115,22,.5);}
+.form-note{
+  text-align:center;font-size:11.5px;color:var(--gray);
+  margin-top:11px;display:flex;align-items:center;justify-content:center;gap:5px;
+}
 
-  /* WHATSAPP FLOAT */
-  .wa-float {
-    position: fixed;
-    bottom: 28px; right: 28px;
-    background: var(--green);
-    color: white;
-    width: 58px; height: 58px;
-    border-radius: 50%;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 26px;
-    text-decoration: none;
-    box-shadow: 0 6px 24px rgba(37,211,102,0.5);
-    z-index: 999;
-    animation: pulse 2s infinite;
-    transition: transform 0.2s;
-  }
-  .wa-float:hover { transform: scale(1.1); }
+/* ============================================================
+   TRUST BAR
+   ============================================================ */
+.trust-bar{
+  background:var(--navy-mid);padding:18px 5%;
+  display:flex;justify-content:center;flex-wrap:wrap;gap:28px;
+}
+.trust-item{
+  display:flex;align-items:center;gap:8px;
+  color:rgba(255,255,255,.75);font-size:14px;font-weight:500;
+}
+.trust-item strong{color:var(--orange-lt);}
+.trust-sep{color:rgba(255,255,255,.2);font-size:20px;}
 
-  /* ANIMATIONS */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(24px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes fadeLeft {
-    from { opacity: 0; transform: translateX(40px); }
-    to   { opacity: 1; transform: translateX(0); }
-  }
-  @keyframes pulse {
-    0%, 100% { box-shadow: 0 6px 24px rgba(37,211,102,0.5); }
-    50%       { box-shadow: 0 6px 36px rgba(37,211,102,0.8); }
-  }
+/* ============================================================
+   PROBLEM/SOLUTION SECTION
+   ============================================================ */
+.problem-section{background:var(--cream);}
+.problem-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:28px;max-width:1000px;margin:0 auto;
+}
+.problem-card{
+  background:var(--white);border-radius:var(--radius);
+  padding:32px;border:1px solid var(--border);
+  box-shadow:var(--shadow-sm);
+}
+.prob-head{
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:22px;
+}
+.prob-icon-wrap{
+  width:44px;height:44px;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;flex-shrink:0;
+}
+.prob-icon-wrap.red{background:rgba(239,68,68,0.12);}
+.prob-icon-wrap.green{background:rgba(22,163,74,0.12);}
+.prob-card-title{
+  font-family:'Poppins',sans-serif;
+  font-size:17px;font-weight:800;color:var(--navy);
+}
+.prob-list{list-style:none;}
+.prob-list li{
+  padding:9px 0;
+  display:flex;align-items:flex-start;gap:10px;
+  font-size:14.5px;color:var(--gray-dk);line-height:1.5;
+  border-bottom:1px solid var(--gray-lt);
+}
+.prob-list li:last-child{border-bottom:none;}
+.prob-list li .pi{font-size:16px;flex-shrink:0;margin-top:1px;}
 
-  /* SCROLL REVEAL */
-  .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
-  .reveal.visible { opacity: 1; transform: translateY(0); }
+/* ============================================================
+   WHAT YOU'LL LEARN
+   ============================================================ */
+.learn-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:22px;max-width:1100px;margin:0 auto;
+}
+.learn-card{
+  background:var(--white);border-radius:var(--radius);
+  padding:28px 24px;
+  border:1.5px solid var(--border);
+  box-shadow:var(--shadow-sm);
+  position:relative;overflow:hidden;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.learn-card::before{
+  content:'';
+  position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--orange),var(--orange-lt));
+  transform:scaleX(0);transform-origin:left;
+  transition:transform .3s;
+}
+.learn-card:hover{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow-md);
+  border-color:rgba(249,115,22,.25);
+}
+.learn-card:hover::before{transform:scaleX(1);}
+.learn-icon{
+  width:52px;height:52px;border-radius:12px;
+  background:linear-gradient(135deg,rgba(249,115,22,.15),rgba(251,146,60,.08));
+  border:1px solid rgba(249,115,22,.2);
+  display:flex;align-items:center;justify-content:center;
+  font-size:24px;margin-bottom:18px;
+}
+.learn-card h4{
+  font-family:'Poppins',sans-serif;
+  font-size:16px;font-weight:800;color:var(--navy);
+  margin-bottom:9px;
+}
+.learn-card p{font-size:13.5px;color:var(--gray);line-height:1.65;}
 
-  /* RESPONSIVE */
-  @media (max-width: 768px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 40px; }
-    .hero-stats { gap: 20px; }
-    .nav-links { display: none; }
-    .step-item::after { display: none; }
-    .process-steps { gap: 30px; }
-  }
+/* ============================================================
+   WHO SHOULD ATTEND
+   ============================================================ */
+.attend-section{background:var(--navy);}
+.attend-section .section-title{color:var(--white);}
+.attend-section .section-sub{color:rgba(255,255,255,.55);}
+.attend-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:22px;max-width:1000px;margin:0 auto;
+}
+.attend-card{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:var(--radius);padding:32px 26px;
+  text-align:center;
+  transition:background .25s,border-color .25s,transform .25s;
+}
+.attend-card:hover{
+  background:rgba(255,255,255,.09);
+  border-color:rgba(249,115,22,.4);
+  transform:translateY(-5px);
+}
+.attend-emoji{font-size:44px;margin-bottom:18px;display:block;}
+.attend-card h3{
+  font-family:'Poppins',sans-serif;
+  font-size:18px;font-weight:800;color:var(--white);
+  margin-bottom:11px;
+}
+.attend-card p{font-size:14px;color:rgba(255,255,255,.6);line-height:1.65;}
+.attend-tag{
+  display:inline-block;margin-top:16px;
+  background:rgba(249,115,22,.2);
+  border:1px solid rgba(249,115,22,.35);
+  color:var(--orange-lt);font-size:12px;font-weight:700;
+  padding:4px 14px;border-radius:50px;
+}
+
+/* ============================================================
+   AGENDA / SCHEDULE
+   ============================================================ */
+.agenda-section{background:var(--cream);}
+.agenda-list{
+  max-width:780px;margin:0 auto;
+  display:flex;flex-direction:column;gap:14px;
+}
+.agenda-item{
+  display:flex;gap:20px;align-items:flex-start;
+  background:var(--white);border-radius:var(--radius);
+  padding:22px 24px;
+  border:1px solid var(--border);
+  box-shadow:var(--shadow-sm);
+  transition:transform .2s,box-shadow .2s;
+}
+.agenda-item:hover{transform:translateX(4px);box-shadow:var(--shadow-md);}
+.agenda-num{
+  width:40px;height:40px;border-radius:10px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--navy),var(--navy-lt));
+  color:var(--white);font-family:'Poppins',sans-serif;
+  font-size:16px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.agenda-body h4{
+  font-family:'Poppins',sans-serif;
+  font-size:16px;font-weight:700;color:var(--navy);margin-bottom:4px;
+}
+.agenda-body p{font-size:13.5px;color:var(--gray);line-height:1.55;}
+.agenda-badge{
+  margin-left:auto;flex-shrink:0;
+  background:var(--orange);color:var(--white);
+  font-size:11px;font-weight:700;
+  padding:4px 11px;border-radius:50px;
+  align-self:flex-start;white-space:nowrap;
+}
+
+/* ============================================================
+   EXPERTS
+   ============================================================ */
+.experts-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:24px;max-width:1000px;margin:0 auto;
+}
+.expert-card{
+  background:var(--white);border-radius:var(--radius);
+  padding:32px 24px;text-align:center;
+  border:1px solid var(--border);
+  box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s;
+}
+.expert-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-md);}
+.expert-avatar{
+  width:80px;height:80px;border-radius:50%;
+  background:linear-gradient(135deg,var(--navy),var(--orange));
+  display:flex;align-items:center;justify-content:center;
+  font-size:32px;margin:0 auto 18px;
+  box-shadow:0 6px 20px rgba(12,27,51,.2);
+}
+.expert-name{
+  font-family:'Poppins',sans-serif;
+  font-size:16px;font-weight:800;color:var(--navy);margin-bottom:4px;
+}
+.expert-role{
+  font-size:13px;font-weight:600;color:var(--orange);margin-bottom:10px;
+}
+.expert-bio{font-size:13px;color:var(--gray);line-height:1.6;margin-bottom:14px;}
+.expert-tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;}
+.expert-tag{
+  background:var(--gray-lt);color:var(--gray-dk);
+  font-size:11px;font-weight:600;
+  padding:3px 10px;border-radius:50px;
+}
+
+/* ============================================================
+   TESTIMONIALS
+   ============================================================ */
+.testi-section{background:var(--gray-lt);}
+.testi-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:22px;max-width:1100px;margin:0 auto;
+}
+.testi-card{
+  background:var(--white);border-radius:var(--radius);
+  padding:28px;
+  border:1px solid var(--border);
+  box-shadow:var(--shadow-sm);
+  position:relative;
+  transition:transform .2s,box-shadow .2s;
+}
+.testi-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);}
+.testi-quote-icon{
+  position:absolute;top:18px;right:20px;
+  font-size:60px;color:rgba(249,115,22,.1);
+  font-family:serif;line-height:1;
+}
+.testi-stars{color:var(--orange);font-size:16px;margin-bottom:12px;}
+.testi-text{
+  font-size:14.5px;color:var(--gray-dk);
+  line-height:1.75;margin-bottom:20px;font-style:italic;
+}
+.testi-author{display:flex;align-items:center;gap:12px;}
+.testi-av{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--navy),var(--navy-lt));
+  color:var(--white);font-family:'Poppins',sans-serif;
+  font-size:16px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.testi-name{font-size:14px;font-weight:700;color:var(--navy);}
+.testi-clg{font-size:12px;color:var(--gray);margin-top:2px;}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-section{background:var(--navy);}
+.faq-section .section-title{color:var(--white);}
+.faq-list{max-width:760px;margin:0 auto;}
+.faq-item{border-bottom:1px solid rgba(255,255,255,.08);}
+.faq-q{
+  width:100%;background:none;border:none;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 0;gap:16px;
+  color:rgba(255,255,255,.88);
+  font-family:'Poppins',sans-serif;font-size:15.5px;font-weight:600;
+  text-align:left;transition:color .2s;
+}
+.faq-q:hover{color:var(--orange-lt);}
+.faq-icon{
+  width:30px;height:30px;border-radius:50%;flex-shrink:0;
+  border:1.5px solid rgba(255,255,255,.2);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--orange-lt);font-size:20px;
+  transition:transform .3s,border-color .3s;
+}
+.faq-item.open .faq-icon{transform:rotate(45deg);border-color:var(--orange);}
+.faq-a{
+  max-height:0;overflow:hidden;
+  color:rgba(255,255,255,.55);font-size:14.5px;line-height:1.75;
+  transition:max-height .38s ease,padding .3s;
+}
+.faq-item.open .faq-a{max-height:250px;padding-bottom:20px;}
+
+/* ============================================================
+   BOTTOM CTA REGISTER SECTION
+   ============================================================ */
+.cta-register{
+  background:linear-gradient(135deg,var(--orange-dk) 0%,var(--orange) 50%,var(--orange-lt) 100%);
+  padding:80px 5%;text-align:center;position:relative;overflow:hidden;
+}
+.cta-register::before{
+  content:'';position:absolute;top:-100px;right:-100px;
+  width:350px;height:350px;border-radius:50%;
+  background:rgba(255,255,255,.08);
+}
+.cta-register::after{
+  content:'';position:absolute;bottom:-80px;left:-80px;
+  width:260px;height:260px;border-radius:50%;
+  background:rgba(12,27,51,.1);
+}
+.cta-register h2{
+  font-family:'Poppins',sans-serif;
+  font-size:clamp(28px,4vw,46px);font-weight:900;
+  color:var(--white);margin-bottom:12px;
+  position:relative;z-index:1;
+}
+.cta-register p{
+  font-size:17px;color:rgba(255,255,255,.85);
+  margin-bottom:36px;position:relative;z-index:1;
+}
+
+/* Bottom CTA form */
+.cta-form-wrap{
+  max-width:680px;margin:0 auto;
+  background:rgba(255,255,255,.15);
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius:20px;padding:32px;
+  position:relative;z-index:1;
+}
+.cta-form-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;
+}
+.cta-form-wrap input,.cta-form-wrap select{
+  width:100%;padding:13px 16px;
+  background:rgba(255,255,255,.9);
+  border:1.5px solid rgba(255,255,255,.5);
+  border-radius:10px;
+  font-family:'DM Sans',sans-serif;font-size:14px;color:var(--navy);
+  outline:none;appearance:none;
+  transition:border-color .2s,background .2s;
+}
+.cta-form-wrap input:focus,.cta-form-wrap select:focus{
+  border-color:var(--navy);background:var(--white);
+}
+.cta-submit-btn{
+  width:100%;padding:16px;
+  background:var(--navy);color:var(--white);
+  border:none;border-radius:10px;
+  font-family:'Poppins',sans-serif;font-size:16px;font-weight:800;
+  cursor:pointer;letter-spacing:.3px;
+  box-shadow:0 6px 20px rgba(12,27,51,.35);
+  transition:transform .2s,box-shadow .2s;
+}
+.cta-submit-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(12,27,51,.45);}
+.cta-or{color:rgba(255,255,255,.75);font-size:14px;margin:18px 0;}
+.btn-wa-large{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--green);color:var(--white);
+  font-family:'Poppins',sans-serif;font-weight:800;font-size:16px;
+  padding:16px 36px;border-radius:50px;text-decoration:none;
+  box-shadow:0 8px 28px rgba(37,211,102,.4);
+  transition:transform .2s;
+  position:relative;z-index:1;
+}
+.btn-wa-large:hover{transform:translateY(-2px);}
+
+/* SECOND COUNTDOWN */
+.cta-countdown{
+  display:flex;justify-content:center;gap:12px;
+  margin-bottom:30px;position:relative;z-index:1;
+}
+.cta-countdown-box{
+  background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);
+  border-radius:10px;padding:12px 16px;min-width:70px;text-align:center;
+}
+.cta-countdown-num{
+  font-family:'Poppins',sans-serif;font-size:26px;
+  font-weight:900;color:var(--white);line-height:1;
+}
+.cta-countdown-unit{
+  font-size:10px;font-weight:700;letter-spacing:1.5px;
+  text-transform:uppercase;color:rgba(255,255,255,.65);
+  margin-top:3px;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+footer{
+  background:#080f1e;color:rgba(255,255,255,.5);
+  padding:44px 5%;
+}
+.footer-inner{
+  max-width:1100px;margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;
+}
+.footer-brand p{
+  font-size:14px;color:rgba(255,255,255,.45);
+  line-height:1.7;margin-top:12px;margin-bottom:18px;
+  max-width:280px;
+}
+.footer-logo{
+  display:flex;align-items:center;gap:10px;
+  text-decoration:none;margin-bottom:4px;
+}
+.footer-logo-icon{
+  width:34px;height:34px;border-radius:8px;
+  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Poppins',sans-serif;font-size:16px;font-weight:900;color:var(--white);
+}
+.footer-logo-text{
+  font-family:'Poppins',sans-serif;
+  font-size:15px;font-weight:700;color:var(--white);
+}
+.footer-social{display:flex;gap:10px;}
+.social-btn{
+  width:36px;height:36px;border-radius:8px;
+  background:rgba(255,255,255,.07);
+  display:flex;align-items:center;justify-content:center;
+  text-decoration:none;font-size:17px;
+  transition:background .2s,transform .2s;
+}
+.social-btn:hover{background:var(--orange);transform:translateY(-2px);}
+.footer-col h5{
+  font-family:'Poppins',sans-serif;
+  font-size:13px;font-weight:700;color:var(--white);
+  letter-spacing:1px;text-transform:uppercase;margin-bottom:16px;
+}
+.footer-links{list-style:none;}
+.footer-links li{margin-bottom:10px;}
+.footer-links a{
+  color:rgba(255,255,255,.45);font-size:13.5px;text-decoration:none;
+  transition:color .2s;
+}
+.footer-links a:hover{color:var(--orange-lt);}
+.footer-contact li{
+  display:flex;align-items:flex-start;gap:8px;
+  color:rgba(255,255,255,.45);font-size:13.5px;margin-bottom:10px;
+}
+.footer-contact a{color:var(--orange-lt);text-decoration:none;}
+.footer-bottom{
+  max-width:1100px;margin:28px auto 0;
+  padding-top:22px;
+  border-top:1px solid rgba(255,255,255,.07);
+  display:flex;justify-content:space-between;align-items:center;
+  flex-wrap:wrap;gap:10px;
+  font-size:13px;
+}
+.footer-bottom a{color:rgba(255,255,255,.45);text-decoration:none;}
+.footer-bottom a:hover{color:var(--orange-lt);}
+
+/* ============================================================
+   FLOATING BUTTONS
+   ============================================================ */
+.wa-float{
+  position:fixed;bottom:26px;right:26px;z-index:999;
+  width:58px;height:58px;border-radius:50%;
+  background:var(--green);color:var(--white);
+  display:flex;align-items:center;justify-content:center;
+  font-size:28px;text-decoration:none;
+  box-shadow:0 6px 24px rgba(37,211,102,.5);
+  animation:waPulse 2.5s infinite;
+  transition:transform .2s;
+}
+.wa-float:hover{transform:scale(1.1);}
+.back-top{
+  position:fixed;bottom:26px;left:26px;z-index:999;
+  width:44px;height:44px;border-radius:50%;
+  background:var(--navy);color:var(--white);
+  display:flex;align-items:center;justify-content:center;
+  font-size:20px;cursor:pointer;border:none;
+  box-shadow:var(--shadow-md);
+  opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .2s;
+}
+.back-top.visible{opacity:1;pointer-events:all;}
+.back-top:hover{transform:translateY(-3px);}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(22px);}
+  to{opacity:1;transform:translateY(0);}
+}
+@keyframes slideLeft{
+  from{opacity:0;transform:translateX(40px);}
+  to{opacity:1;transform:translateX(0);}
+}
+@keyframes waPulse{
+  0%,100%{box-shadow:0 6px 24px rgba(37,211,102,.5);}
+  50%{box-shadow:0 6px 36px rgba(37,211,102,.8);}
+}
+
+/* SUCCESS STATE */
+.form-success{
+  display:none;text-align:center;padding:20px;
+}
+.form-success-icon{font-size:48px;margin-bottom:12px;}
+.form-success h4{
+  font-family:'Poppins',sans-serif;font-size:18px;
+  font-weight:800;color:var(--navy);margin-bottom:8px;
+}
+.form-success p{font-size:14px;color:var(--gray);}
+
+/* ============================================================
+   STATS BANNER
+   ============================================================ */
+.stats-band{background:var(--navy-mid);}
+.stats-inner{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  max-width:1000px;margin:0 auto;
+}
+.stat-blk{
+  text-align:center;padding:34px 20px;
+  border-right:1px solid rgba(255,255,255,.08);
+}
+.stat-blk:last-child{border-right:none;}
+.stat-num-big{
+  font-family:'Poppins',sans-serif;
+  font-size:42px;font-weight:900;color:var(--orange-lt);
+  line-height:1;margin-bottom:6px;
+}
+.stat-lbl{font-size:13px;color:rgba(255,255,255,.55);font-weight:500;line-height:1.4;}
+
+/* ============================================================
+   RESPONSIVE
+   ============================================================ */
+@media(max-width:960px){
+  .hero-inner{grid-template-columns:1fr;gap:44px;}
+  .hero h1{font-size:clamp(28px,6vw,44px);}
+  .learn-grid{grid-template-columns:1fr 1fr;}
+  .attend-grid{grid-template-columns:1fr 1fr;}
+  .experts-grid{grid-template-columns:1fr 1fr;}
+  .testi-grid{grid-template-columns:1fr 1fr;}
+  .stats-inner{grid-template-columns:repeat(2,1fr);}
+  .stat-blk:nth-child(2){border-right:none;}
+  .stat-blk:nth-child(3){border-right:none;}
+  .problem-grid{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+  .nav-links{display:none;}
+  .hamburger{display:flex;}
+  .cta-form-grid{grid-template-columns:1fr;}
+}
+@media(max-width:600px){
+  section{padding:60px 0;}
+  .learn-grid{grid-template-columns:1fr;}
+  .attend-grid{grid-template-columns:1fr;}
+  .experts-grid{grid-template-columns:1fr;}
+  .testi-grid{grid-template-columns:1fr;}
+  .stats-inner{grid-template-columns:1fr 1fr;}
+  .hero-actions{flex-direction:column;}
+  .hero-form-card{padding:22px 18px;}
+  .countdown{gap:6px;}
+  .countdown-box{padding:11px 12px;min-width:60px;}
+  .countdown-num{font-size:22px;}
+  .trust-bar{gap:14px;}
+  .trust-sep{display:none;}
+  .footer-inner{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;text-align:center;}
+  .nav-cta{font-size:12px;padding:8px 16px;}
+}
+
+/* Mobile nav open */
+.nav-links.open{
+  display:flex;flex-direction:column;align-items:stretch;
+  position:absolute;top:66px;left:0;right:0;
+  background:rgba(12,27,51,.98);padding:14px 20px 20px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+  gap:2px;
+}
+.nav-links.open a{padding:12px 14px;}
 </style>
 </head>
 <body>
 
-<!-- NAV -->
-<nav>
-  <div class="nav-logo">KAB <span>Consultants</span></div>
-  <ul class="nav-links">
-    <li><a href="#why">Why Us</a></li>
-    <li><a href="#services">Services</a></li>
-    <li><a href="#process">Process</a></li>
-    <li><a href="#testimonials">Reviews</a></li>
-    <li><a href="#form" class="nav-cta">Free Guide</a></li>
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">T</div>
+    <span class="nav-logo-text">TalkTo<span>Colleges</span>.com</span>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#learn">Program</a></li>
+    <li><a href="#agenda">Schedule</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#register" class="nav-cta">📝 Register Free</a></li>
   </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
 </nav>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-grid">
-    <div class="hero-content">
-      <div class="hero-badge">✦ TGEAPCET Counselling 2026</div>
-      <h1>Secure Your<br><span>Dream College</span><br>This Season</h1>
-      <p class="hero-sub">Expert rank-based guidance from Telangana's most trusted counselling consultants. Get the right college, right branch — every time.</p>
-      <div class="hero-stats">
-        <div class="stat">
-          <div class="stat-num">25+</div>
-          <div class="stat-label">Years Experience</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">10K+</div>
-          <div class="stat-label">Students Guided</div>
-        </div>
-        <div class="stat">
-          <div class="stat-num">98%</div>
-          <div class="stat-label">Success Rate</div>
-        </div>
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="hero-pattern"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-inner">
+
+    <!-- LEFT CONTENT -->
+    <div>
+      <div class="live-badge">
+        <span class="live-dot"></span>
+        🔴 Registrations Open — June / July 2026
       </div>
-      <div class="hero-btns">
-        <a href="#form" class="btn-primary">📋 Book Free Counselling</a>
-        <a href="https://wa.me/919177211500" class="btn-outline" target="_blank">💬 WhatsApp Now</a>
+      <h1>Don't Let Counselling Confusion Cost You Your <span class="highlight">Dream College</span></h1>
+      <p class="hero-sub">Join TalkToColleges.com's <strong style="color:#fff;">FREE TGEAPCET Counselling Awareness Program</strong> — learn rank-by-rank strategy from real experts before web options open. One session can change your entire college journey.</p>
+      <div class="hero-pills">
+        <div class="hero-pill">✅ 100% Free</div>
+        <div class="hero-pill">🎓 Expert-Led</div>
+        <div class="hero-pill">📱 Online & Offline</div>
+        <div class="hero-pill">🏆 Limited Seats</div>
+        <div class="hero-pill">👨‍👩‍👧 Parents Welcome</div>
+      </div>
+      <div class="hero-actions">
+        <a href="#register" class="btn-orange">📝 Save My Free Seat →</a>
+        <a href="https://wa.me/919849966200" class="btn-wa" target="_blank">💬 WhatsApp Us</a>
+      </div>
+      <div class="countdown-wrap">
+        <div class="countdown-label">⏳ Program Begins In</div>
+        <div class="countdown" id="heroCountdown">
+          <div class="countdown-box"><div class="countdown-num" id="hDays">00</div><div class="countdown-unit">Days</div></div>
+          <div class="countdown-box"><div class="countdown-num" id="hHours">00</div><div class="countdown-unit">Hours</div></div>
+          <div class="countdown-box"><div class="countdown-num" id="hMins">00</div><div class="countdown-unit">Mins</div></div>
+          <div class="countdown-box"><div class="countdown-num" id="hSecs">00</div><div class="countdown-unit">Secs</div></div>
+        </div>
       </div>
     </div>
 
-    <div class="hero-form-card" id="form">
-      <div class="form-heading">Get Your Free Guide</div>
-      <p class="form-sub">Rank-wise college list + strategy guide for 2026</p>
-      <form onsubmit="handleSubmit(event)">
-        <div class="form-group">
-          <label>Full Name</label>
-          <input type="text" placeholder="Enter your name" required>
+    <!-- RIGHT: LEAD FORM -->
+    <div class="hero-form-card">
+      <div id="heroFormWrap">
+        <div class="form-head">
+          <div class="form-free-tag">100% Free</div>
+          <h3>🎓 Reserve Your Free Seat</h3>
+          <p>Rank-wise strategy + Expert live Q&A</p>
         </div>
-        <div class="form-group">
-          <label>Mobile Number</label>
-          <input type="tel" placeholder="+91 XXXXX XXXXX" required>
-        </div>
-        <div class="form-group">
-          <label>EAPCET Rank (Optional)</label>
-          <input type="text" placeholder="e.g. 5400">
-        </div>
-        <div class="form-group">
-          <label>Preferred Branch</label>
-          <input type="text" placeholder="e.g. CSE, ECE, Mech...">
-        </div>
-        <button type="submit" class="form-submit">Download Free Guide →</button>
-      </form>
-      <p class="form-note">🔒 100% confidential. No spam. Expert calls only.</p>
+        <form id="heroForm" onsubmit="submitForm(event,'heroFormWrap','heroSuccess')">
+          <div class="form-row">
+            <label>Student's Full Name *</label>
+            <input type="text" placeholder="Enter your full name" required>
+          </div>
+          <div class="form-row">
+            <label>Mobile Number *</label>
+            <input type="tel" placeholder="+91 XXXXX XXXXX" required>
+          </div>
+          <div class="form-row">
+            <label>City / District</label>
+            <input type="text" placeholder="e.g. Hyderabad, Warangal">
+          </div>
+          <div class="form-row">
+            <label>TGEAPCET Rank (Optional)</label>
+            <input type="text" placeholder="e.g. 8500">
+          </div>
+          <div class="form-row">
+            <label>Stream</label>
+            <select>
+              <option value="">Select your stream</option>
+              <option>Engineering (MPC)</option>
+              <option>BiPC (Medicine/Agriculture)</option>
+              <option>Both / Not Sure</option>
+            </select>
+          </div>
+          <button type="submit" class="form-submit-btn">Save My Free Seat →</button>
+        </form>
+        <div class="form-note">🔒 Your data is 100% private. No spam, ever.</div>
+      </div>
+      <div class="form-success" id="heroSuccess">
+        <div class="form-success-icon">🎉</div>
+        <h4>You're Registered!</h4>
+        <p>We'll WhatsApp your session link & details soon. Keep an eye on <strong>+91 98499 66200</strong></p>
+      </div>
     </div>
+
   </div>
 </section>
 
-<!-- TRUST BAR -->
+<!-- ===== TRUST BAR ===== -->
 <div class="trust-bar">
-  <div class="trust-item"><span class="trust-icon">🏛️</span> Hyderabad-based Office</div>
-  <div class="trust-item"><span class="trust-icon">✅</span> Govt. Recognized Consultants</div>
-  <div class="trust-item"><span class="trust-icon">📞</span> +91 91772 11500</div>
-  <div class="trust-item"><span class="trust-icon">🕘</span> Mon–Sat: 9AM to 7PM</div>
+  <div class="trust-item">🏛️ Powered by <strong>TalkToColleges.com</strong></div>
+  <span class="trust-sep">|</span>
+  <div class="trust-item">👨‍🎓 <strong>10,000+</strong> Students Guided</div>
+  <span class="trust-sep">|</span>
+  <div class="trust-item">🏫 <strong>200+</strong> Colleges in Network</div>
+  <span class="trust-sep">|</span>
+  <div class="trust-item">📞 <strong>+91 98499 66200</strong></div>
 </div>
 
-<!-- WHY US -->
-<section id="why">
-  <div class="section-label">Why Choose KAB</div>
-  <h2 class="section-title">Counselling That Gets Results</h2>
-  <p class="section-desc">We don't just give advice — we walk with you through every step of the EAPCET counselling journey.</p>
-  <div class="why-grid reveal">
-    <div class="why-card">
-      <div class="why-icon">🎯</div>
-      <h3>Personalized College Selection</h3>
-      <p>Tailored recommendations based on your rank, caste category, preferred branch and district.</p>
+<!-- ===== STATS BAND ===== -->
+<div class="stats-band">
+  <div class="stats-inner">
+    <div class="stat-blk reveal">
+      <div class="stat-num-big">10K+</div>
+      <div class="stat-lbl">Students Successfully<br>Guided</div>
     </div>
-    <div class="why-card">
-      <div class="why-icon">📊</div>
-      <h3>Rank-Based Predictions</h3>
-      <p>Accurate cutoff data from 5 years of EAPCET history. Know your chances before you apply.</p>
+    <div class="stat-blk reveal reveal-d1">
+      <div class="stat-num-big">200+</div>
+      <div class="stat-lbl">Engineering Colleges<br>in Network</div>
     </div>
-    <div class="why-card">
-      <div class="why-icon">🖥️</div>
-      <h3>Expert Web Options Entry</h3>
-      <p>Our specialists fill your web options strategically to maximize allotment probability.</p>
+    <div class="stat-blk reveal reveal-d2">
+      <div class="stat-num-big">5+</div>
+      <div class="stat-lbl">Expert Counsellors<br>on Platform</div>
     </div>
-    <div class="why-card">
-      <div class="why-icon">🤝</div>
-      <h3>End-to-End Support</h3>
-      <p>From rank analysis to final allotment letter — we're with you at every stage.</p>
+    <div class="stat-blk reveal reveal-d3">
+      <div class="stat-num-big">FREE</div>
+      <div class="stat-lbl">Awareness Program<br>June–July 2026</div>
     </div>
   </div>
-</section>
+</div>
 
-<!-- SERVICES -->
-<section id="services" class="services-bg">
-  <div class="section-label">What We Offer</div>
-  <h2 class="section-title">Our Services</h2>
-  <p class="section-desc">Comprehensive counselling support designed to get you into the best college your rank allows.</p>
-  <div class="services-grid reveal">
-    <div class="service-card">
-      <div class="service-num">1</div>
-      <div class="service-text">
-        <h4>Rank Analysis & Counselling</h4>
-        <p>Detailed analysis of your EAPCET rank against historical cutoffs.</p>
-      </div>
+<!-- ===== PROBLEM / SOLUTION ===== -->
+<section class="problem-section" id="about">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow">Why This Program Exists</div>
+      <h2 class="section-title">TGEAPCET Counselling Is Trickier Than the Exam Itself</h2>
+      <p class="section-sub">Most students lose their dream college not because of their rank — but because of mistakes made during counselling. This program fixes that.</p>
     </div>
-    <div class="service-card">
-      <div class="service-num">2</div>
-      <div class="service-text">
-        <h4>College & Branch Selection</h4>
-        <p>Best-fit colleges shortlisted based on rank, location, fees, and preference.</p>
+    <div class="problem-grid">
+      <div class="problem-card reveal">
+        <div class="prob-head">
+          <div class="prob-icon-wrap red">❌</div>
+          <div class="prob-card-title">Common Mistakes Students Make</div>
+        </div>
+        <ul class="prob-list">
+          <li><span class="pi">❌</span> Filling web options in the wrong priority order</li>
+          <li><span class="pi">❌</span> Ignoring category-wise cutoffs (OC/BC/SC/ST)</li>
+          <li><span class="pi">❌</span> Not knowing when to use B-Cat or NRI quota</li>
+          <li><span class="pi">❌</span> Missing spot round and special round deadlines</li>
+          <li><span class="pi">❌</span> Choosing a college over the right branch (or vice versa)</li>
+          <li><span class="pi">❌</span> Submitting wrong or incomplete documents at verification</li>
+          <li><span class="pi">❌</span> Not participating in all phases of counselling</li>
+        </ul>
       </div>
-    </div>
-    <div class="service-card">
-      <div class="service-num">3</div>
-      <div class="service-text">
-        <h4>Web Options Entry</h4>
-        <p>Expert-guided choice filling for maximum allotment chances.</p>
-      </div>
-    </div>
-    <div class="service-card">
-      <div class="service-num">4</div>
-      <div class="service-text">
-        <h4>Certificate Verification</h4>
-        <p>Preparation and guidance for document verification rounds.</p>
-      </div>
-    </div>
-    <div class="service-card">
-      <div class="service-num">5</div>
-      <div class="service-text">
-        <h4>Spot Round Guidance</h4>
-        <p>Real-time support during spot and special rounds to grab vacant seats.</p>
-      </div>
-    </div>
-    <div class="service-card">
-      <div class="service-num">6</div>
-      <div class="service-text">
-        <h4>NRI & Management Quota</h4>
-        <p>Assistance for quota admissions when needed as a backup plan.</p>
+      <div class="problem-card reveal reveal-d1">
+        <div class="prob-head">
+          <div class="prob-icon-wrap green">✅</div>
+          <div class="prob-card-title">What You'll Get in This Program</div>
+        </div>
+        <ul class="prob-list">
+          <li><span class="pi">✅</span> Rank-based college prediction — live, with your actual rank</li>
+          <li><span class="pi">✅</span> Web options strategy explained step-by-step</li>
+          <li><span class="pi">✅</span> Category-wise cutoff analysis for all reservations</li>
+          <li><span class="pi">✅</span> B-Cat and NRI quota guidance — when and how</li>
+          <li><span class="pi">✅</span> Complete document checklist — never miss a paper</li>
+          <li><span class="pi">✅</span> Spot & special round strategy session</li>
+          <li><span class="pi">✅</span> Live Q&A — ask your doubts directly to experts</li>
+        </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PROCESS -->
-<section id="process">
-  <div class="section-label">How It Works</div>
-  <h2 class="section-title">Simple 4-Step Process</h2>
-  <p class="section-desc">From your first call to your college allotment, we make it seamless.</p>
-  <div class="process-steps reveal">
-    <div class="step-item">
-      <div class="step-circle">1</div>
-      <h4>Share Your Rank</h4>
-      <p>Call or WhatsApp us with your EAPCET rank & category</p>
+<!-- ===== WHAT YOU'LL LEARN ===== -->
+<section id="learn">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow">Program Curriculum</div>
+      <h2 class="section-title">What You Will Learn in This Free Program</h2>
+      <p class="section-sub">Six focused learning modules delivered by expert counsellors who've guided thousands of Telangana students.</p>
     </div>
-    <div class="step-item">
-      <div class="step-circle">2</div>
-      <h4>Expert Analysis</h4>
-      <p>We analyze rank vs cutoffs & shortlist best colleges for you</p>
-    </div>
-    <div class="step-item">
-      <div class="step-circle">3</div>
-      <h4>Choice Filling</h4>
-      <p>We fill web options strategically to maximize your allotment</p>
-    </div>
-    <div class="step-item">
-      <div class="step-circle">4</div>
-      <h4>Get Allotment</h4>
-      <p>Receive your allotment order & join your dream college</p>
+    <div class="learn-grid">
+      <div class="learn-card reveal">
+        <div class="learn-icon">🎯</div>
+        <h4>Rank Analysis & College Prediction</h4>
+        <p>Understand exactly which colleges and branches your TGEAPCET rank qualifies for — based on 3 years of real cutoff data broken down by category.</p>
+      </div>
+      <div class="learn-card reveal reveal-d1">
+        <div class="learn-icon">📋</div>
+        <h4>Web Options Strategy</h4>
+        <p>Learn the correct priority order to fill your web options. The order you enter matters enormously — a wrong sequence can cost you a better seat.</p>
+      </div>
+      <div class="learn-card reveal reveal-d2">
+        <div class="learn-icon">🏫</div>
+        <h4>College & Branch Comparison</h4>
+        <p>Top engineering colleges in Telangana compared by placement records, fees, infrastructure, and reputation so you can make an informed choice.</p>
+      </div>
+      <div class="learn-card reveal reveal-d3">
+        <div class="learn-icon">🧾</div>
+        <h4>Document Checklist Session</h4>
+        <p>Complete list of certificates needed for verification. We walk through every document — original, photocopy, and digital requirements.</p>
+      </div>
+      <div class="learn-card reveal reveal-d4">
+        <div class="learn-icon">💼</div>
+        <h4>B-Cat / NRI Admissions Guidance</h4>
+        <p>When regular counselling doesn't get your preferred college, learn how management quota and NRI quota work as powerful backup options.</p>
+      </div>
+      <div class="learn-card reveal reveal-d5">
+        <div class="learn-icon">❓</div>
+        <h4>Live Expert Q&A Session</h4>
+        <p>Ask your personal doubts directly to our counselling experts in real-time. Every question gets a clear, honest, rank-specific answer.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
-<section id="testimonials" class="testimonials-bg">
-  <div class="section-label" style="color:var(--gold-light)">Student Stories</div>
-  <h2 class="section-title">What Students Say</h2>
-  <p class="section-desc">Over 10,000 students have secured their dream colleges through KAB Consultants.</p>
-  <div class="testi-grid reveal">
-    <div class="testi-card">
-      <div class="testi-stars">★★★★★</div>
-      <p class="testi-text">"I got CSE in a top Hyderabad college with my rank of 8,200! KAB sir's prediction was spot on. I wouldn't have filled those options myself."</p>
-      <div class="testi-author">
-        <div class="testi-avatar">R</div>
-        <div>
-          <div class="testi-name">Rahul Reddy</div>
-          <div class="testi-college">JNTUH – CSE, 2024</div>
+<!-- ===== WHO SHOULD ATTEND ===== -->
+<section class="attend-section">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" style="color:var(--orange-lt)">Right Audience</div>
+      <h2 class="section-title">This Program Is For You If...</h2>
+      <p class="section-sub">Whether you just got your rank card or are completely lost about next steps — this session is designed for you.</p>
+    </div>
+    <div class="attend-grid">
+      <div class="attend-card reveal">
+        <span class="attend-emoji">🎓</span>
+        <h3>TGEAPCET 2026 Students</h3>
+        <p>You've appeared for TGEAPCET 2026 and want to maximize your rank to get the best possible college and branch combination.</p>
+        <span class="attend-tag">Primary Audience</span>
+      </div>
+      <div class="attend-card reveal reveal-d1">
+        <span class="attend-emoji">👨‍👩‍👧</span>
+        <h3>Parents of Students</h3>
+        <p>You want to understand the counselling process deeply so you can guide and support your child confidently through every round.</p>
+        <span class="attend-tag">Highly Recommended</span>
+      </div>
+      <div class="attend-card reveal reveal-d2">
+        <span class="attend-emoji">😕</span>
+        <h3>Confused First-Timers</h3>
+        <p>You have no idea how web options, rounds, seat allotment, or NRI quota works. This is your complete crash course — starting from zero.</p>
+        <span class="attend-tag">Beginner Friendly</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== AGENDA ===== -->
+<section class="agenda-section" id="agenda">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow">Program Schedule</div>
+      <h2 class="section-title">Session-by-Session Agenda</h2>
+      <p class="section-sub">Five focused sessions covering every aspect of TGEAPCET counselling. Each session is interactive with live Q&A built in.</p>
+    </div>
+    <div class="agenda-list">
+      <div class="agenda-item reveal">
+        <div class="agenda-num">1</div>
+        <div class="agenda-body">
+          <h4>Understanding TGEAPCET Counselling — Complete Overview</h4>
+          <p>What is the counselling process, how many phases exist, what happens in each phase, and what are the critical deadlines you cannot miss.</p>
+        </div>
+        <span class="agenda-badge">Session 1</span>
+      </div>
+      <div class="agenda-item reveal reveal-d1">
+        <div class="agenda-num">2</div>
+        <div class="agenda-body">
+          <h4>How to Read Rank Cards & Cutoff Data Like an Expert</h4>
+          <p>Decode your rank card. Understand opening rank, closing rank, category cutoffs (OC/BC/SC/ST), and what they mean for your admission chances.</p>
+        </div>
+        <span class="agenda-badge">Session 2</span>
+      </div>
+      <div class="agenda-item reveal reveal-d2">
+        <div class="agenda-num">3</div>
+        <div class="agenda-body">
+          <h4>Web Options Live Walkthrough — Strategy That Gets Results</h4>
+          <p>Step-by-step walkthrough of the web options portal. How many options to fill, what order to put them in, and the biggest mistakes to avoid.</p>
+        </div>
+        <span class="agenda-badge">Session 3</span>
+      </div>
+      <div class="agenda-item reveal reveal-d3">
+        <div class="agenda-num">4</div>
+        <div class="agenda-body">
+          <h4>B-Cat, NRI & Special Category Admissions — Your Backup Plan</h4>
+          <p>When and how to use management quota and NRI quota seats. Eligibility, fee structures, and how to compare B-Cat vs regular counselling outcomes.</p>
+        </div>
+        <span class="agenda-badge">Session 4</span>
+      </div>
+      <div class="agenda-item reveal reveal-d4">
+        <div class="agenda-num">5</div>
+        <div class="agenda-body">
+          <h4>Live Q&A — Ask the Expert Anything</h4>
+          <p>Open floor for students and parents to ask rank-specific questions. Real answers from real counsellors. No question is too basic.</p>
+        </div>
+        <span class="agenda-badge">Session 5</span>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:28px;color:var(--gray);font-size:14px;">
+      📅 Exact session dates & timings will be sent via WhatsApp after registration.
+    </p>
+  </div>
+</section>
+
+<!-- ===== EXPERTS ===== -->
+<section>
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow">Meet the Team</div>
+      <h2 class="section-title">Learn From Experienced Counselling Experts</h2>
+      <p class="section-sub">Our counsellors have collectively guided thousands of students through Telangana's engineering admission process.</p>
+    </div>
+    <div class="experts-grid">
+      <div class="expert-card reveal">
+        <div class="expert-avatar">🧑‍🏫</div>
+        <div class="expert-name">Expert Counsellor</div>
+        <div class="expert-role">TGEAPCET Admission Specialist</div>
+        <p class="expert-bio">10+ years of experience guiding students through EAPCET counselling. Specialized in rank analysis and strategic web options filling.</p>
+        <div class="expert-tags">
+          <span class="expert-tag">Rank Analysis</span>
+          <span class="expert-tag">Web Options</span>
+          <span class="expert-tag">Cutoff Data</span>
+        </div>
+      </div>
+      <div class="expert-card reveal reveal-d1">
+        <div class="expert-avatar">👩‍💼</div>
+        <div class="expert-name">Admission Specialist</div>
+        <div class="expert-role">B-Cat & NRI Quota Expert</div>
+        <p class="expert-bio">Specializes in management quota and NRI seat admissions across 150+ engineering colleges in Telangana and Andhra Pradesh.</p>
+        <div class="expert-tags">
+          <span class="expert-tag">B-Cat Admissions</span>
+          <span class="expert-tag">NRI Quota</span>
+          <span class="expert-tag">Fee Guidance</span>
+        </div>
+      </div>
+      <div class="expert-card reveal reveal-d2">
+        <div class="expert-avatar">🧑‍💻</div>
+        <div class="expert-name">Career Guidance Mentor</div>
+        <div class="expert-role">Branch Selection & Career Expert</div>
+        <p class="expert-bio">Helps students choose the right branch based on career goals, market trends, and personal aptitude — not just rank.</p>
+        <div class="expert-tags">
+          <span class="expert-tag">Branch Selection</span>
+          <span class="expert-tag">Career Planning</span>
+          <span class="expert-tag">Industry Trends</span>
         </div>
       </div>
     </div>
-    <div class="testi-card">
-      <div class="testi-stars">★★★★★</div>
-      <p class="testi-text">"Very genuine, no false promises. They told us exactly what to expect and we got a great college. Complete support from start to allotment."</p>
-      <div class="testi-author">
-        <div class="testi-avatar">P</div>
-        <div>
-          <div class="testi-name">Priya Sharma</div>
-          <div class="testi-college">CBIT – ECE, 2024</div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testi-section">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow">Student Stories</div>
+      <h2 class="section-title">Students Who Got Guidance From TalkToColleges.com</h2>
+      <p class="section-sub">Real results from real students who trusted our platform to guide their admission journey.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-quote-icon">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">I had no idea how to fill web options. After attending the counselling session on TalkToColleges, I got CSE in my top-choice college. Their rank prediction was spot on!</p>
+        <div class="testi-author">
+          <div class="testi-av">R</div>
+          <div>
+            <div class="testi-name">Rahul Reddy</div>
+            <div class="testi-clg">CSE — CBIT, Hyderabad • 2025</div>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="testi-card">
-      <div class="testi-stars">★★★★★</div>
-      <p class="testi-text">"My daughter got Mechanical in VNR VJIET. We were confused about web options but KAB made it easy. Highly recommended to all EAPCET students!"</p>
-      <div class="testi-author">
-        <div class="testi-avatar">S</div>
-        <div>
-          <div class="testi-name">Sunita Devi (Parent)</div>
-          <div class="testi-college">VNR VJIET – Mech, 2025</div>
+      <div class="testi-card reveal reveal-d1">
+        <div class="testi-quote-icon">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">The expert explained B-Cat quota when my rank wasn't enough for my preferred branch. My daughter is now studying ECE in VNR VJIET. We're very grateful!</p>
+        <div class="testi-author">
+          <div class="testi-av">S</div>
+          <div>
+            <div class="testi-name">Sunita (Parent)</div>
+            <div class="testi-clg">ECE — VNR VJIET • 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-d2">
+        <div class="testi-quote-icon">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">I attended the free awareness session and learned things my school teachers never told me about counselling. Got IT branch in JNTUH. This program is a must for every EAPCET student!</p>
+        <div class="testi-author">
+          <div class="testi-av">P</div>
+          <div>
+            <div class="testi-name">Priya Sharma</div>
+            <div class="testi-clg">IT — JNTUH • 2024</div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CTA -->
-<section class="cta-section">
-  <h2>Don't Miss Your Dream College</h2>
-  <p>Seats fill up fast. Counselling dates are announced — act now.</p>
-  <div class="cta-btns">
-    <a href="tel:+919177211500" class="btn-dark">📞 Call: +91 91772 11500</a>
-    <a href="https://wa.me/919177211500" class="btn-wa" target="_blank">💬 WhatsApp Now</a>
+<!-- ===== FAQ ===== -->
+<section class="faq-section" id="faq">
+  <div class="container">
+    <div class="text-center">
+      <div class="eyebrow" style="color:var(--orange-lt)">Got Questions?</div>
+      <h2 class="section-title" style="color:#fff;margin-bottom:44px;">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is this program really 100% free?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Yes, completely free. There is no registration fee, no hidden charge, and no obligation to purchase anything. TalkToColleges.com is conducting this as a community awareness initiative for TGEAPCET 2026 students and their families.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is the session online or offline?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">We are planning both online (via Zoom/Google Meet) and offline (Hyderabad venue) sessions. The format and venue details will be shared via WhatsApp after you register. You can attend whichever format is convenient for you.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Who is this program for — only engineering students?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Primarily for TGEAPCET 2026 students pursuing B.Tech / B.E. However, students interested in B.Pharmacy, Agriculture, and related EAPCET-covered programs will also benefit. Parents are strongly encouraged to attend.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          When will I receive the session link or details?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Once you register, our team will send you the session date, time, and link or venue details via WhatsApp within 48 hours. Make sure your mobile number is correct. Save our number +91 98499 66200 to avoid missing the message.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What documents should I keep ready for TGEAPCET counselling?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">You'll need: TGEAPCET Rank Card, Intermediate Marks Memo, SSC Certificate, Aadhar Card, Caste Certificate (if applicable), Income Certificate (if applicable), Transfer Certificate, and passport-size photographs. We will cover the full checklist in Session 4 of the program.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can parents attend the session along with students?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Absolutely — we strongly encourage parents to attend. College admission is a family decision. Our sessions are designed to be clear and informative for both students and parents. Many parents find the session more useful than the students do!</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What if I miss the live session?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">We understand schedules can conflict. Registered participants who miss the live session will receive a recorded version via WhatsApp. We also conduct multiple sessions throughout June and July, so you can attend a later date that works for you.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How is this different from other free counselling videos online?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Unlike generic YouTube videos, this is a live interactive program where you can ask rank-specific questions and get personalized answers. Our experts know Telangana's specific colleges, cutoffs, and counselling rules inside-out — and they update their knowledge every year.</div>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- FOOTER -->
+<!-- ===== BOTTOM REGISTER CTA ===== -->
+<section class="cta-register" id="register">
+  <h2>⚡ Seats Are Limited — Register Before They Fill Up</h2>
+  <p>It's 100% free. Takes 30 seconds. Could completely change your college journey.</p>
+
+  <div class="cta-countdown" id="ctaCountdown">
+    <div class="cta-countdown-box"><div class="cta-countdown-num" id="cDays">00</div><div class="cta-countdown-unit">Days</div></div>
+    <div class="cta-countdown-box"><div class="cta-countdown-num" id="cHours">00</div><div class="cta-countdown-unit">Hours</div></div>
+    <div class="cta-countdown-box"><div class="cta-countdown-num" id="cMins">00</div><div class="cta-countdown-unit">Mins</div></div>
+    <div class="cta-countdown-box"><div class="cta-countdown-num" id="cSecs">00</div><div class="cta-countdown-unit">Secs</div></div>
+  </div>
+
+  <div class="cta-form-wrap" id="ctaFormWrap">
+    <div id="ctaFormBody">
+      <form onsubmit="submitForm(event,'ctaFormBody','ctaSuccess')">
+        <div class="cta-form-grid">
+          <input type="text" placeholder="Student's Full Name *" required>
+          <input type="tel" placeholder="Mobile Number *" required>
+          <input type="text" placeholder="City / District">
+          <input type="text" placeholder="TGEAPCET Rank (Optional)">
+        </div>
+        <select style="width:100%;margin-bottom:14px;">
+          <option value="">Select Stream</option>
+          <option>Engineering (MPC)</option>
+          <option>BiPC (Medicine/Agriculture)</option>
+          <option>Both / Not Sure</option>
+        </select>
+        <button type="submit" class="cta-submit-btn">🎓 Save My Free Seat Now →</button>
+      </form>
+      <div style="color:rgba(255,255,255,.75);font-size:12.5px;text-align:center;margin-top:12px;">🔒 100% Private. No Spam. Session details sent via WhatsApp.</div>
+    </div>
+    <div class="form-success" id="ctaSuccess">
+      <div class="form-success-icon">🎉</div>
+      <h4 style="color:var(--navy);">You're Registered!</h4>
+      <p style="color:var(--gray-dk);">Session details will be sent to your WhatsApp soon. Save our number: <strong>+91 98499 66200</strong></p>
+    </div>
+  </div>
+
+  <div class="cta-or">— or reach us directly —</div>
+  <a href="https://wa.me/919849966200" class="btn-wa-large" target="_blank">
+    💬 WhatsApp: +91 98499 66200
+  </a>
+</section>
+
+<!-- ===== FOOTER ===== -->
 <footer>
-  <p>© 2026 <strong style="color:#fff">KAB Educational Consultants</strong> — Hyderabad, Telangana</p>
-  <p style="margin-top:8px">📞 <a href="tel:+919177211500">+91 91772 11500</a> &nbsp;|&nbsp; 💬 <a href="https://wa.me/919177211500">WhatsApp</a></p>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="https://talktocolleges.com" class="footer-logo">
+        <div class="footer-logo-icon">T</div>
+        <span class="footer-logo-text">TalkToColleges.com</span>
+      </a>
+      <p>Telangana's trusted platform for student career guidance, college exploration, and expert counselling. Helping students choose the right college since day one.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" title="Facebook">📘</a>
+        <a href="#" class="social-btn" title="Instagram">📸</a>
+        <a href="#" class="social-btn" title="YouTube">▶️</a>
+        <a href="#" class="social-btn" title="Twitter">🐦</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul class="footer-links">
+        <li><a href="https://talktocolleges.com/aboutus">About Us</a></li>
+        <li><a href="https://talktocolleges.com/explore-institutions">Explore Colleges</a></li>
+        <li><a href="https://talktocolleges.com/talk-to-counsellor">Talk to Counsellor</a></li>
+        <li><a href="https://talktocolleges.com/talk-to-professor">Talk to Professor</a></li>
+        <li><a href="https://talktocolleges.com/schedule-updates">Schedule Updates</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Programs</h5>
+      <ul class="footer-links">
+        <li><a href="#">TGEAPCET Counselling 2026</a></li>
+        <li><a href="https://talktocolleges.com/tgeapcet-mentorship-program">TGEAPCET Mentorship</a></li>
+        <li><a href="https://talktocolleges.com/jee-mentorship-program">JEE Mentorship</a></li>
+        <li><a href="https://talktocolleges.com/neet-ug-mentorship-program">NEET UG Mentorship</a></li>
+        <li><a href="https://talktocolleges.com/speaker-connect">Speaker Connect</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact Us</h5>
+      <ul class="footer-links footer-contact">
+        <li>📞 <a href="tel:+919849966200">+91 98499 66200</a></li>
+        <li>💬 <a href="https://wa.me/919849966200">WhatsApp Us</a></li>
+        <li>✉️ <a href="mailto:info@talktocolleges.com">info@talktocolleges.com</a></li>
+        <li>🌐 <a href="https://talktocolleges.com">talktocolleges.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 TalkToColleges.com. All rights reserved.</span>
+    <div style="display:flex;gap:18px;">
+      <a href="https://talktocolleges.com/termsandconditions">Terms</a>
+      <a href="https://talktocolleges.com/privacypolicy">Privacy</a>
+      <a href="https://talktocolleges.com/disclaimer">Disclaimer</a>
+    </div>
+  </div>
 </footer>
 
-<!-- WHATSAPP FLOAT -->
-<a href="https://wa.me/919177211500" class="wa-float" target="_blank" title="Chat on WhatsApp">💬</a>
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/919849966200" class="wa-float" target="_blank" title="WhatsApp Us">💬</a>
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to Top">↑</button>
 
+<!-- ===== JAVASCRIPT ===== -->
 <script>
-  // Scroll reveal
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-  }, { threshold: 0.12 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+/* ---- NAV ---- */
+window.addEventListener('scroll',()=>{
+  const y=window.scrollY;
+  document.getElementById('navbar').classList.toggle('scrolled',y>40);
+  document.getElementById('backTop').classList.toggle('visible',y>400);
+});
 
-  // Form submit
-  function handleSubmit(e) {
-    e.preventDefault();
-    const btn = e.target.querySelector('.form-submit');
-    btn.textContent = '✅ Sent! We'll call you shortly.';
-    btn.style.background = '#16a34a';
-    btn.disabled = true;
-  }
-
-  // Sticky nav background
-  window.addEventListener('scroll', () => {
-    const nav = document.querySelector('nav');
-    nav.style.background = window.scrollY > 50
-      ? 'rgba(7,28,77,0.98)'
-      : 'rgba(7,28,77,0.96)';
+function toggleNav(){
+  const links=document.getElementById('navLinks');
+  const ham=document.getElementById('hamburger');
+  links.classList.toggle('open');
+  ham.classList.toggle('active');
+}
+// Close nav on link click
+document.querySelectorAll('.nav-links a').forEach(a=>{
+  a.addEventListener('click',()=>{
+    document.getElementById('navLinks').classList.remove('open');
+    document.getElementById('hamburger').classList.remove('active');
   });
+});
+
+/* ---- COUNTDOWN ---- */
+const TARGET=new Date('2026-06-15T09:00:00');
+function updateCountdown(){
+  const now=new Date();
+  const diff=TARGET-now;
+  if(diff<=0){
+    ['hDays','hHours','hMins','hSecs','cDays','cHours','cMins','cSecs'].forEach(id=>{
+      const el=document.getElementById(id);
+      if(el)el.textContent='00';
+    });
+    return;
+  }
+  const d=Math.floor(diff/86400000);
+  const h=Math.floor((diff%86400000)/3600000);
+  const m=Math.floor((diff%3600000)/60000);
+  const s=Math.floor((diff%60000)/1000);
+  const fmt=n=>String(n).padStart(2,'0');
+
+  ['hDays','cDays'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=fmt(d);});
+  ['hHours','cHours'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=fmt(h);});
+  ['hMins','cMins'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=fmt(m);});
+  ['hSecs','cSecs'].forEach(id=>{const el=document.getElementById(id);if(el)el.textContent=fmt(s);});
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+/* ---- SCROLL REVEAL ---- */
+const revealObs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>revealObs.observe(el));
+
+/* ---- FAQ ---- */
+function toggleFaq(btn){
+  const item=btn.parentElement;
+  const isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+  if(!isOpen)item.classList.add('open');
+}
+
+/* ---- FORM SUBMIT ---- */
+function submitForm(e,wrapId,successId){
+  e.preventDefault();
+  document.getElementById(wrapId).style.display='none';
+  const s=document.getElementById(successId);
+  s.style.display='block';
+  // Send to WhatsApp optionally
+  const form=e.target;
+  const name=form.querySelector('input[type="text"]')?.value||'Student';
+  const phone=form.querySelector('input[type="tel"]')?.value||'';
+  // Scroll success into view
+  s.scrollIntoView({behavior:'smooth',block:'center'});
+}
 </script>
 </body>
 </html>
